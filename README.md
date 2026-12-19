@@ -254,21 +254,31 @@ The following application workflows have been manually tested:
 
 ## 10. AI-Assisted Development – Code0
 
-Code0 was used during development to assist with selected coding and development activities.
+C## 10. AI-Assisted Development – CodeZero
 
-The following table should document actual Code0 interactions and the independent verification performed:
+CodeZero AI IDE by Frigga Labs was used during the development and review of CloudSync. Five activities were performed to evaluate the backend, frontend, API validation, error handling and application security.
 
-| No. | Development Activity | How Code0 Helped | Independent Verification | Final Outcome |
+| No. | Activity | How CodeZero Helped | Independent Verification | Outcome |
 |---|---|---|---|---|
-| 1 | [Actual activity] | [Assistance received] | [How the suggestion was checked] | [Result] |
-| 2 | [Actual activity] | [Assistance received] | [How the suggestion was checked] | [Result] |
-| 3 | [Actual activity] | [Assistance received] | [How the suggestion was checked] | [Result] |
-| 4 | [Actual activity] | [Assistance received] | [How the suggestion was checked] | [Result] |
-| 5 | [Actual activity] | [Assistance received] | [How the suggestion was checked] | [Result] |
+| 1 | Backend Code Review | Reviewed Express configuration, MongoDB connection, Mongoose models, controllers and REST API routes. | Compared the findings with the actual backend source files. | Identified potential reliability, validation and security improvements. |
+| 2 | API Validation Review | Examined required fields, numeric constraints, enums, update operations and ObjectId validation. | Checked the existing Mongoose schema and controller validation behavior. | Confirmed existing schema validations and identified additional validation improvements. |
+| 3 | Error Handling Review | Evaluated database failures, HTTP status codes, missing records and error responses. | Reviewed controller try/catch blocks and server startup logic. | Identified opportunities to improve error handling and graceful shutdown. |
+| 4 | Frontend Code Review | Reviewed React state management, Axios integration, form validation, charts and responsive design. | Compared suggestions with the existing React components and API routes. | Identified frontend usability, maintainability and performance improvements. |
+| 5 | Security Review | Examined environment variables, CORS, Helmet, rate limiting, input validation and authentication gaps. | Inspected backend middleware, API routes and project configuration. | Identified security risks and recommended future hardening measures. |
 
-AI-assisted suggestions were reviewed and tested before being incorporated into the project.
+### CodeZero Evidence
 
----
+Screenshots documenting the five activities are available in the `Code0-Evidence/` directory.
+
+| Activity | Evidence |
+|---|---|
+| Backend Code Review | `01-backend-code-review.png` |
+| API Validation Review | `02-api-validation-review.png` |
+| Error Handling Review | `03-error-handling-review.png` |
+| Frontend Code Review | `04-frontend-code-review.png` |
+| Security Review | `05-security-review.png` |
+
+AI-generated recommendations were independently reviewed against the existing source code. Suggestions were not treated as confirmed defects without verification.
 
 ## 11. Future Enhancements
 
